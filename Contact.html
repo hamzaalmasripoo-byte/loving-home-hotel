@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تواصل معنا - Loving Home Hotel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header-wrapper">
+  <div class="top-bar">
+    <div class="right"><span>أدرج ضمن الاحتمالات</span></div>
+    <div class="left"><span>تسجيل دخول العملاء</span><button class="reserve-btn" onclick="showBookingForm()">احجز الآن</button></div>
+  </div>
+  <div class="divider"></div>
+  <div class="navbar">
+    <div class="hamburger">☰</div>
+    <div class="menu">
+      <a href="home.html">الرئيسية</a>
+      <a href="about us.html">من نحن</a>
+      <a href="rooms.html">الغرف</a>
+      <a href="Services.html">الخدمات</a>
+      <a href="Booking.html">الحجوزات</a>
+      <a href="Contact.html">تواصل معنا</a>
+    </div>
+    <div class="logo">
+      <div class="en">Loving Home Hotel</div>
+      <div class="ar">هوتيل لوفينق هوم</div>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+  <h2>تواصل معنا</h2>
+  <p>نحن هنا لمساعدتك! إذا كان لديك أي أسئلة أو تحتاج إلى مساعدة، لا تتردد في الاتصال بنا.</p>
+  
+  <h3>معلومات الاتصال</h3>
+  <p>📞 الهاتف: 079-123-4567</p>
+  <p>✉ البريد الالكتروني: info@lovinghomehotel.com</p>
+  <p>📍 العنوان: شارع الحيوانات الأليفة، المدينة، البلد</p>
+  
+  <h3>ساعات العمل</h3>
+  <p>الأحد - الخميس: 8:00 ص - 8:00 م</p>
+  <p>الجمعة - السبت: 9:00 ص - 6:00 م</p>
+  
+  <h3>أرسل لنا رسالة</h3>
+  <form onsubmit="submitContact(event)">
+    <input type="text" placeholder="اسمك" id="contactName" required>
+    <input type="email" placeholder="البريد الالكتروني" id="contactEmail" required>
+    <textarea placeholder="رسالتك" id="contactMessage" rows="5" required></textarea>
+    <button class="reserve-btn" type="submit">إرسال الرسالة</button>
+  </form>
+  <p id="contactResult" style="color:green;font-weight:bold;margin-top:10px;"></p>
+</div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

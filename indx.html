@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loving Home Hotel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header-wrapper">
+  <div class="top-bar">
+    <div class="right"><span>أدرج ضمن الاحتمالات</span></div>
+    <div class="left"><span>تسجيل دخول العملاء</span><button class="reserve-btn" onclick="showBookingForm()">احجز الآن</button></div>
+  </div>
+  <div class="divider"></div>
+  <div class="navbar">
+    <div class="hamburger">☰</div>
+    <div class="menu">
+      <a href="home.html">الرئيسية</a>
+      <a href="about us.html">من نحن</a>
+      <a href="rooms.html">الغرف</a>
+      <a href="Services.html">الخدمات</a>
+      <a href="Booking.html">الحجوزات</a>
+      <a href="Contact.html">تواصل معنا</a>
+    </div>
+    <div class="logo">
+      <div class="en">Loving Home Hotel</div>
+      <div class="ar">هوتيل لوفينق هوم</div>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+  <div class="hero">
+    <div class="hero-text">
+      <h1>أهلاً بكم في فندق لوفينغ هوم</h1>
+      <p>تجربة إقامة فاخرة لكلبك في قلب المدينة مع اهتمام كامل بصحته وسعادته</p>
+      <button class="reserve-btn" onclick="showBookingForm()">احجز الآن</button>
+    </div>
+  </div>
+
+  <h2 style="margin-top:40px;">الأجنحة المميزة</h2>
+  <div class="rooms-booking">
+    <div class="room-card">
+      <img src="https://static.sayidaty.net/styles/900_scale/public/2018/09/17/4150001-199861099.jpg.webp" alt="غرفة عادية للكلاب">
+      <h3>غرفة عادية للكلاب</h3>
+      <p>إقامة مريحة للكلاب مع سرير ناعم وألعاب.</p>
+      <button class="reserve-btn" onclick="showBookingForm('Standard Dog Room')">احجز الآن</button>
+    </div>
+    <div class="room-card">
+      <img src="https://static.sayidaty.net/styles/900_scale/public/2018/09/17/4149976-1344733542.jpg.webp" alt="جناح فاخر للكلاب">
+      <h3>جناح فاخر للكلاب</h3>
+      <p>جناح فاخر مع مساحة كبيرة ولوازم مميزة للكلاب.</p>
+      <button class="reserve-btn" onclick="showBookingForm('Luxury Dog Suite')">احجز الآن</button>
+    </div>
+    <div class="room-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK2qRCVIKKy9x5SLmyaTqHctP_KWB44lgZig&s" alt="غرفة ديلوكس للكلاب">
+      <h3>غرفة ديلوكس للكلاب</h3>
+      <p>غرفة فاخرة مع إطلالة رائعة ومساحة للعب.</p>
+      <button class="reserve-btn" onclick="showBookingForm('Deluxe Dog Room')">احجز الآن</button>
+    </div>
+  </div>
+
+  <h2 style="margin-top:40px;">خدماتنا</h2>
+  <ul>
+    <li>العناية اليومية بالكلاب مع ألعاب وتمارين.</li>
+    <li>التغذية المخصصة حسب حجم واحتياجات كل كلب.</li>
+    <li>جلسات تدريب ومساج لضمان الراحة والسعادة.</li>
+    <li>مراقبة 24 ساعة لضمان سلامة وصحة كل كلب.</li>
+  </ul>
+
+  <h2 style="margin-top:40px;">عروضنا الحالية</h2>
+  <div class="rooms-booking">
+    <div class="room-card">
+      <img src="https://png.pngtree.com/thumb_back/fh260/background/20230723/pngtree-a-hotel-room-with-a-stunning-3d-rendered-luxurious-blue-bedroom-image_3771385.jpg" alt="عرض الصيف">
+      <h3>عرض الصيف</h3>
+      <p>خصم 15% على جميع الأجنحة خلال موسم الصيف.</p>
+    </div>
+    <div class="room-card">
+      <img src="https://image-tc.galaxy.tf/wijpeg-7kwhq9ax2327498qf9d4cmqpf/z90868cv_wide.jpg?crop=0%2C100%2C1920%2C1080" alt="باقة الأسرة">
+      <h3>باقة الأسرة</h3>
+      <p>إقامة مجانية للكلب الثاني عند حجز جناحين معاً.</p>
+    </div>
+  </div>
+
+  <h2 style="margin-top:40px;">ماذا يقول العملاء</h2>
+  <div class="rooms-booking">
+    <div class="room-card">
+      <p>"أفضل مكان أرسل فيه كلبي، الرعاية ممتازة والخدمات رائعة!"</p>
+      <h3>– سارة</h3>
+    </div>
+    <div class="room-card">
+      <p>"الكلاب كانت سعيدة جداً والفريق مهني وودود."</p>
+      <h3>– أحمد</h3>
+    </div>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

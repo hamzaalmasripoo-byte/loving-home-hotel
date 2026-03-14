@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الغرف - Loving Home Hotel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header-wrapper">
+  <div class="top-bar">
+    <div class="right"><span>أدرج ضمن الاحتمالات</span></div>
+    <div class="left"><span>تسجيل دخول العملاء</span><button class="reserve-btn" onclick="showBookingForm()">احجز الآن</button></div>
+  </div>
+  <div class="divider"></div>
+  <div class="navbar">
+    <div class="hamburger">☰</div>
+    <div class="menu">
+      <a href="home.html">الرئيسية</a>
+      <a href="about us.html">من نحن</a>
+      <a href="rooms.html">الغرف</a>
+      <a href="Services.html">الخدمات</a>
+      <a href="Booking.html">الحجوزات</a>
+      <a href="Contact.html">تواصل معنا</a>
+    </div>
+    <div class="logo">
+      <div class="en">Loving Home Hotel</div>
+      <div class="ar">هوتيل لوفينق هوم</div>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+  <h2>الغرف والأجنحة</h2>
+  <div class="rooms-booking">
+    <div class="room-card">
+      <img src="https://static.sayidaty.net/styles/900_scale/public/2018/09/17/4150001-199861099.jpg.webp" alt="غرفة عادية للكلاب">
+      <h3>غرفة عادية للكلاب</h3>
+      <p>إقامة مريحة للكلاب مع سرير ناعم وألعاب.</p>
+      <button class="reserve-btn" onclick="showBookingForm('Standard Dog Room')">احجز الآن</button>
+    </div>
+    <div class="room-card">
+      <img src="https://static.sayidaty.net/styles/900_scale/public/2018/09/17/4149976-1344733542.jpg.webp" alt="جناح فاخر للكلاب">
+      <h3>جناح فاخر للكلاب</h3>
+      <p>جناح فاخر مع مساحة كبيرة ولوازم مميزة للكلاب.</p>
+      <button class="reserve-btn" onclick="showBookingForm('Luxury Dog Suite')">احجز الآن</button>
+    </div>
+    <div class="room-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK2qRCVIKKy9x5SLmyaTqHctP_KWB44lgZig&s" alt="غرفة ديلوكس للكلاب">
+      <h3>غرفة ديلوكس للكلاب</h3>
+      <p>غرفة فاخرة مع إطلالة رائعة ومساحة للعب.</p>
+      <button class="reserve-btn" onclick="showBookingForm('Deluxe Dog Room')">احجز الآن</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
